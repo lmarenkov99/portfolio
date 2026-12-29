@@ -1,200 +1,443 @@
 <!DOCTYPE html>
-<html lang="ru">
-
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Leonid Marenkov</title>
-  <link rel="stylesheet" href="css/libs.min.css">
-  <link rel="stylesheet" href="https://use.typekit.net/oov2wcw.css">
-  <link rel="stylesheet" href="css/style.min.css">
+<meta charset="utf-8">
+<title>Leonid Marenkov, web developer in Tallinn: frontend, backend, iOS</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Freelance web developer in Tallinn, Estonia. Websites, web apps, API integrations and fixes to existing sites. Also iPhone and Apple Watch apps. Remote worldwide.">
+<link rel="canonical" href="https://lmarenkov99.github.io/portfolio/">
+<link rel="alternate" hreflang="en" href="https://lmarenkov99.github.io/portfolio/">
+<link rel="alternate" hreflang="ru" href="https://lmarenkov99.github.io/portfolio/ru/">
+<link rel="alternate" hreflang="x-default" href="https://lmarenkov99.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lmarenkov99.github.io/portfolio/">
+<meta property="og:site_name" content="Leonid Marenkov">
+<meta property="og:title" content="Leonid Marenkov, web developer in Tallinn: frontend, backend, iOS">
+<meta property="og:description" content="Freelance web developer in Tallinn, Estonia. Websites, web apps, API integrations and fixes to existing sites. Also iPhone and Apple Watch apps. Remote worldwide.">
+<meta property="og:image" content="https://lmarenkov99.github.io/portfolio/img/preview-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leonid Marenkov, web developer in Tallinn: frontend, backend, iOS">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b3d2e">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/geologica-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/golos-text-latin-wght-normal.woff2">
+<link rel="stylesheet" href="style.css">
+<script>
+document.documentElement.classList.add('js');
+// Русскоязычный браузер открывает русскую версию. Выбор пользователя важнее.
+{
+  let lang = null;
+  try { lang = localStorage.getItem('lang'); } catch {}
+  if (!lang) lang = /^ru\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || '') ? 'ru' : 'en';
+  if (lang === 'ru') {
+    document.documentElement.classList.add('wait');
+    if (self === top) location.replace((location.protocol === 'file:' ? 'ru/index.html' : 'ru/') + location.hash);
+  }
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Leonid Marenkov","jobTitle":"Web and iOS developer","url":"https://lmarenkov99.github.io/portfolio/","email":"mailto:lmarenkov99@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Tallinn","addressCountry":"EE"},"knowsLanguage":["ru","en"],"sameAs":["https://github.com/lmarenkov99","https://t.me/Lmarenkov99"],"knowsAbout":["Frontend development","Backend development","API integration","iOS development"]}</script>
 </head>
-
 <body>
+<a class="skip" href="#web">Skip to projects</a>
 
-  <div class="wrapper">
+<header class="head">
+  <a class="brand" href="#top">Leonid Marenkov</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Sections">
+    <a href="#web">Web projects</a>
+    <a href="#apps">Mobile apps</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="lang" lang="ru" hreflang="ru" data-lang="ru" href="ru/index.html">Русский</a>
+</header>
 
-    <div class="content">
-      <main class="main">
-
-        <header class="header">
-          <div class="container">
-            <div class="header__inner">
-              <ul class="header__nav">
-                <li><a href="#portfolio">Портфолио</a></li>
-                <li><a href="#contacts">Контакты</a></li>
-              </ul>
-              <div class="header__link">
-                <!-- <a href="#" class="header__lang">En</a> -->
-                <ul class="header__social">
-                  <li>
-                    <a href="https://github.com/lmarenkov99" target="_blank">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                        <path
-                          d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                      </svg>
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </header>
-
-        <section class="welcome">
-          <div class="container">
-            <div class="welcome__title">
-              <span>Привет!</span>
-              <span>Я - Леонид Маренков</span>
-              <span>Фронтенд и Бекенд разработчик</span>
-            </div>
-            <div class="welcome__skills">
-              <div class="welcome__skills-front">
-                <div class="welcome__skills-title">Frontend Development</div>
-                <div class="welcome__skills-name">HTML, CSS, LESS, SASS, Bootstrap</div>
-              </div>
-              <div class="welcome__skills-web">
-                <div class="welcome__skills-title">Web Development</div>
-                <div class="welcome__skills-name">JavaScript, Jquery, Gulp, Git, PHP, Wordpress, Woocommerce</div>
-              </div>
-            </div>
-            <p class="welcome__skills-exp">Коммерческий опыт работы: более 1,5 года</p>
-          </div>
-        </section>
-
-        <section class="workWith">
-          <div class="container">
-            <div class="workWith__title">С кем я работал:</div>
-            <div class="workWith__logo">
-              <img src="images/shrimpLogo.svg" alt="Shrimp">
-              <img src="images/grandeRossoLogo.svg" alt="Grande Rosso">
-              <img src="images/hyperXlogo.png" alt="Hyper X">
-              <img src="images/barberdogLogo.png" alt="BarberDog">
-              <img src="images/wellMediaLogo.png" alt="WellMedia">
-              <img src="images/happyChildLogo.png" alt="Радость детства">
-            </div>
-          </div>
-        </section>
-
-        <section class="myWork" id="portfolio">
-          <div class="container">
-            <div class="myWork__inner">
-              <a href="https://www.shrimp.gg/" target="_blank" class="myWork__card live">
-                <img src="images/cards/shrimpCard.jpg" alt="Shrimp">
-                <p>Live</p>
-                <div class="myWork__card-title">Shrimp</div>
-                <div class="myWork__card-descr">front-end разработка</div>
-              </a>
-              <a href="https://lmarenkov99.github.io/Grande-Rosso/" target="_blank" class="myWork__card">
-                <img src="images/cards/grandeRossoCard.jpg" alt="Grande Rosso">
-                <div class="myWork__card-title">Grande Rosso</div>
-                <div class="myWork__card-descr">front-end разработка</div>
-              </a>
-              <a href="https://inerrable-fathoms.000webhostapp.com/" target="_blank" class="myWork__card live">
-                <img src="images/cards/mooverbox.jpg" alt="mooverbox">
-                <p>Live</p>
-                <div class="myWork__card-title">Mooverbox</div>
-                <div class="myWork__card-descr">front-end & back-end разработка</div>
-              </a>
-              <a href="https://lmarenkov99.github.io/hyperX/" target="_blank" class="myWork__card">
-                <img src="images/cards/hyperXCard.jpg" alt="Hyper X">
-                <div class="myWork__card-title">Hyper X</div>
-                <div class="myWork__card-descr">front-end разработка</div>
-              </a>
-              <a href="https://help.fond-rd.ru" target="_blank" class="myWork__card live">
-                <img src="images/cards/happyChildCard.jpg" alt="Радость детства">
-                <p>Live</p>
-                <div class="myWork__card-title">Радость детства</div>
-                <div class="myWork__card-descr">front-end разработка</div>
-              </a>
-              <a href="https://lmarenkov99.github.io/wellMedia-calc/" target="_blank" class="myWork__card">
-                <img src="images/cards/wellMediaCard.jpg" alt="WellMedia-calc">
-                <div class="myWork__card-title">WellMedia</div>
-                <div class="myWork__card-descr">front-end разработка</div>
-              </a>
-              <a href="https://khimki-avto.ru" target="_blank" class="myWork__card live">
-                <img src="images/cards/glassRepairCard.jpg" alt="glass-repair">
-                <p>Live</p>
-                <div class="myWork__card-title">Сколам-НЕТ</div>
-                <div class="myWork__card-descr">front-end разработка</div>
-              </a>
-            </div>
-          </div>
-        </section>
-
-      </main>
-    </div>
-
-
-    <footer class="footer" id="contacts">
-      <div class="container">
-        <div class="footer__title">Давайте сотрудничать! Свяжитесь со мной удобным для вас способом</div>
-        <div class="footer__link">
-          <a href="https://t.me/Lmarenkov99" target="_blank">
-            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-              <path class="white"
-                d="M20 40C31.0457 40 40 31.0457 40 20C40 8.9543 31.0457 0 20 0C8.9543 0 0 8.9543 0 20C0 31.0457 8.9543 40 20 40Z"
-                fill="#039BE5" />
-              <path
-                d="M9.15162 19.5666L28.4349 12.1316C29.33 11.8083 30.1116 12.35 29.8216 13.7033L29.8233 13.7016L26.5399 29.17C26.2966 30.2666 25.6449 30.5333 24.7333 30.0166L19.7333 26.3316L17.3216 28.655C17.0549 28.9216 16.8299 29.1466 16.3133 29.1466L16.6683 24.0583L25.9349 15.6866C26.3383 15.3316 25.8449 15.1316 25.3133 15.485L13.8616 22.695L8.92495 21.155C7.85328 20.815 7.82995 20.0833 9.15162 19.5666Z"
-                fill="white" />
-            </svg>
-          </a>
-          <a href="https://www.facebook.com/profile.php?id=100007299782930" target="_blank">
-            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-              <path class="white"
-                d="M40 20C40 8.9543 31.0457 0 20 0C8.95431 0 0 8.9543 0 20C0 29.9826 7.31371 38.2566 16.875 39.7569V25.7812H11.7969V20H16.875V15.5938C16.875 10.5812 19.8609 7.8125 24.4293 7.8125C26.6175 7.8125 28.9062 8.20312 28.9062 8.20312V13.125H26.3843C23.8998 13.125 23.125 14.6667 23.125 16.2483V20H28.6719L27.7852 25.7812H23.125V39.7569C32.6863 38.2566 40 29.9826 40 20Z"
-                fill="#1877F2" />
-              <path
-                d="M27.7852 25.7812L28.6719 20H23.125V16.2483C23.125 14.6667 23.8998 13.125 26.3843 13.125H28.9062V8.20312C28.9062 8.20312 26.6175 7.8125 24.4293 7.8125C19.8609 7.8125 16.875 10.5812 16.875 15.5938V20H11.7969V25.7812H16.875V39.7569C18.9457 40.081 21.0543 40.081 23.125 39.7569V25.7812H27.7852Z"
-                fill="white" />
-            </svg>
-          </a>
-          <a href="https://wa.me/37256076547" target="_blank">
-            <svg width="40" height="41" viewBox="0 0 40 41" fill="none">
-              <g clip-path="url(#clip0_72_74)">
-                <path class="white"
-                  d="M34.171 5.83851C30.4107 2.07569 25.4107 0.00229579 20.0836 0C9.10621 0 0.172814 8.93054 0.16842 19.9074C0.16714 23.4163 1.08395 26.8414 2.82655 29.8605L0.0012207 40.1768L10.5585 37.4085C13.4672 38.9948 16.7423 39.8307 20.075 39.8321H20.0835H20.0836C31.0592 39.8321 39.994 30.9 39.9986 19.9236C40.0005 14.6037 37.9307 9.6016 34.171 5.83851ZM20.0836 36.4696H20.0771C17.1065 36.4681 14.1933 35.6705 11.6523 34.1627L11.0476 33.8043L4.78272 35.4468L6.45536 29.3408L6.06137 28.7148C4.40431 26.0801 3.52952 23.0352 3.53076 19.9087C3.5344 10.7851 10.9595 3.36257 20.0899 3.36257C24.5113 3.36441 28.6669 5.08782 31.7923 8.21537C34.9175 11.3429 36.6373 15.5005 36.636 19.9222C36.6321 29.0461 29.2068 36.4696 20.0836 36.4696Z"
-                  fill="#E0E0E0" />
-                <path
-                  d="M0.915527 39.0321L3.6118 29.1871C1.94837 26.3058 1.07361 23.0369 1.07466 19.689C1.07902 9.21376 9.60442 0.691406 20.0795 0.691406C25.1635 0.693702 29.9352 2.67228 33.5229 6.26331C37.1113 9.85431 39.0863 14.6275 39.0842 19.7039C39.0799 30.1794 30.554 38.7025 20.0802 38.7025C20.0795 38.7025 20.0807 38.7025 20.0802 38.7025H20.0718C16.8912 38.7015 13.766 37.9031 10.9904 36.3904L0.915527 39.0321Z"
-                  fill="url(#paint0_linear_72_74)" />
-                <path fill-rule="evenodd" clip-rule="evenodd" class="white"
-                  d="M15.1623 11.4558C14.7939 10.6366 14.406 10.6202 14.0555 10.6059C13.7687 10.5936 13.4405 10.5944 13.1128 10.5944C12.7848 10.5944 12.2519 10.7176 11.8012 11.2098C11.3502 11.7021 10.0793 12.892 10.0793 15.312C10.0793 17.7323 11.8422 20.0709 12.0879 20.3994C12.3339 20.7273 15.4908 25.8524 20.4906 27.824C24.6458 29.4626 25.4914 29.1367 26.3933 29.0547C27.2952 28.9727 29.3035 27.865 29.7134 26.7164C30.1234 25.5679 30.1234 24.5835 30.0004 24.3778C29.8774 24.1728 29.5494 24.0498 29.0575 23.8038C28.5655 23.5579 26.1473 22.3677 25.6963 22.2037C25.2454 22.0397 24.9174 21.9577 24.5894 22.4502C24.2615 22.9422 23.3193 24.0498 23.0323 24.3778C22.7454 24.7065 22.4584 24.7475 21.9664 24.5015C21.4745 24.2548 19.8902 23.7359 18.0108 22.0602C16.5485 20.7565 15.5613 19.1464 15.2743 18.6539C14.9873 18.162 15.2436 17.8955 15.4903 17.6503C15.7112 17.4299 15.9823 17.0761 16.2282 16.7888C16.4737 16.5016 16.5557 16.2966 16.7197 15.9686C16.8837 15.6401 16.8017 15.3529 16.6787 15.107C16.5557 14.861 15.5997 12.4284 15.1623 11.4558Z"
-                  fill="white" />
-                <path class="white"
-                  d="M34.0085 5.77529C30.2914 2.05566 25.3488 0.00611276 20.0828 0.00378418C9.23142 0.00378418 0.400583 8.8318 0.396221 19.6827C0.394942 23.1513 1.30122 26.537 3.02381 29.5216L0.230957 39.7193L10.667 36.9828C13.5424 38.5509 16.7798 39.3773 20.0744 39.3785H20.0827H20.0828C30.9325 39.3785 39.7646 30.549 39.7692 19.6986C39.771 14.4398 37.725 9.49519 34.0085 5.77529ZM20.0828 36.0548H20.0765C17.1398 36.0533 14.2601 35.2649 11.7483 33.7744L11.1505 33.42L4.95755 35.0437L6.61098 29.0078L6.22152 28.389C4.58347 25.7845 3.71872 22.7746 3.71999 19.684C3.72357 10.6651 11.0634 3.32782 20.089 3.32782C24.4597 3.32962 28.5675 5.03326 31.6571 8.1249C34.7464 11.2165 36.4465 15.3264 36.4452 19.6974C36.4413 28.7165 29.1012 36.0548 20.0828 36.0548Z"
-                  fill="white" />
-              </g>
-              <defs>
-                <linearGradient id="paint0_linear_72_74" x1="19.9999" y1="39.0321" x2="19.9999" y2="0.69147"
-                  gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#20B038" />
-                  <stop offset="1" stop-color="#60D66A" />
-                </linearGradient>
-                <clipPath id="clip0_72_74">
-                  <rect width="40" height="40.1768" fill="white" />
-                </clipPath>
-              </defs>
-            </svg>
-          </a>
-          <a href="tel:+37256076547">
-            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-              <path fill-rule="evenodd" clip-rule="evenodd" class="white"
-                d="M20 40C31.0456 40 40 31.0456 40 20C40 8.9543 31.0456 0 20 0C8.9543 0 0 8.9543 0 20C0 31.0456 8.9543 40 20 40ZM26.463 22.723L29.5516 25.819C30.1652 26.436 30.1468 27.457 29.5104 28.0962L28.6286 28.9618L28.6096 28.9448C28.2374 29.2368 27.8082 29.4808 27.349 29.6606C26.9214 29.827 26.5008 29.932 26.062 29.9846C25.8604 30.006 21.1896 30.445 15.3934 24.636C11.2003 20.4334 9.65526 17.3364 10.0631 13.9476C10.1107 13.525 10.2149 13.1033 10.3822 12.6613C10.5637 12.197 10.8077 11.7665 11.0995 11.3932L11.0758 11.3695L11.9463 10.4921C12.5839 9.85282 13.6031 9.83416 14.2169 10.4492L17.3056 13.5456C17.9194 14.1615 17.9018 15.1823 17.2642 15.8216L16.7508 16.3368L15.7064 17.382C15.7531 17.464 15.8004 17.5496 15.8492 17.6382C15.8574 17.653 15.8655 17.6678 15.8737 17.6826L15.8768 17.6882C16.4228 18.6732 17.1696 20.021 18.5862 21.4408C20.0016 22.8602 21.3464 23.6082 22.3292 24.154C22.4362 24.214 22.5378 24.2708 22.6362 24.3252L24.1922 22.7658C24.829 22.1276 25.8478 22.1088 26.463 22.723Z"
-                fill="black" />
-            </svg>
-          </a>
-        </div>
-      </div>
-    </footer>
-
+<main>
+<section id="top" class="hero">
+  <div class="intro">
+    <p class="free">Available for new projects</p>
+    <h1>I build websites and web apps, frontend and backend</h1>
+    <p class="lead">I also connect APIs, improve existing sites and make apps for iPhone and Apple Watch.</p>
+    <div class="buttons"><a class="btn" href="#contact">Discuss a project</a><a class="btn quiet" href="#web">View my work</a></div>
+    <p class="where"><span>Tallinn, Estonia</span><span>Remote worldwide</span></p>
   </div>
+  <div class="stage" aria-hidden="true">
+    <div class="window"><img src="img/wellmedia-1600.webp" srcset="img/wellmedia-480.webp 480w, img/wellmedia-900.webp 900w, img/wellmedia-1600.webp 1600w" sizes="(max-width: 860px) 70vw, 460px" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAoABABoJYwAAujdJXqf9AAA/vUUUeabiuoVqkYa/d1WbmduVXwA)"></div>
+    <div class="window"><img src="img/hyperx-1600.webp" srcset="img/hyperx-480.webp 480w, img/hyperx-900.webp 900w, img/hyperx-1600.webp 1600w" sizes="(max-width: 860px) 88vw, 600px" width="1600" height="1000" alt="" fetchpriority="high" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAoABABoJbACdADx8dn604AA/u+G2H1qwlW0k1R/Zz05Cn8JZQQ+yd4YqpRlpKdQjgjHmlXD5fWQJJkBecCBrSxmtu0gFkNAAA==)"></div>
+    <div class="phone"><img src="img/carlog-home-en-720.webp" srcset="img/carlog-home-en-360.webp 360w, img/carlog-home-en-720.webp 720w" sizes="180px" width="720" height="1565" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASoQACMAPwlyrVArpyQitVgIAXAhCWMAAD6J9NOowQRt1lcNZfpy1qo80AD+2PLj2Pgr7gP4qgH5mW9cdgzgE+lZXAURAwP9B4UPRvIn4KQhf07yxZsi4ay8LxfQ5N9geZvBwEHkt40mJFu8/RGHHtZYdUdNZhLwAAA=)"></div>
+    <div class="phone"><img src="img/zenvio-home-720.webp" srcset="img/zenvio-home-360.webp 360w, img/zenvio-home-720.webp 720w" sizes="180px" width="720" height="1565" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoQACMAPxF0sFEsJqSiqqwBgCIJZQAAQXfAT/ZSY13cMjta/7xDgAD+56cLKwMEdaPyQFoFXzEBocCmVU58+LhmQqUx1Cr+Qf7214UdqPBWYEzdU0ogSwmeCQTilueTEX3XKBcNTXCXQT6C3R8JuHwmSbYGAXa88abrJggdFDW6ObSjSlH5HTThlCo0RCEQAAA=)"></div>
+  </div>
+</section>
 
-  <script src="js/libs.min.js"></script>
-  <script src="js/main.js"></script>
+<section id="web" class="web">
+  <div class="heading"><h2>Web projects</h2><p class="lead">Freelance work for clients, plus one project of my own. Open a card to see the task, my part and how it was built. The sites themselves are in Russian.</p></div>
+  <div class="cards">
+    <article class="card open big">
+      <div class="pic"><img src="img/hyperx-1600.webp" srcset="img/hyperx-480.webp 480w, img/hyperx-900.webp 900w, img/hyperx-1600.webp 1600w" sizes="(max-width: 1300px) 92vw, 1240px" width="1600" height="1000" alt="HyperX promo site: Alloy Origins keyboard against Pulsefire Dart mouse" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAoABABoJbACdADx8dn604AA/u+G2H1qwlW0k1R/Zz05Cn8JZQQ+yd4YqpRlpKdQjgjHmlXD5fWQJJkBecCBrSxmtu0gFkNAAA==)"></div>
+      <div class="info">
+        <h3><a href="#hyperx" data-case="hyperx" aria-haspopup="dialog">HyperX: Origins vs Dart</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Interactive promo site for a contest between two gaming devices.</p>
+        <ul><li>Two products, two teams, one page</li><li>Interface for voting, the leaderboard and team scores</li><li>Side-by-side blocks turn into swipeable sliders on phones</li></ul>
+        <p class="stack">HTML, SCSS, JavaScript, jQuery, Slick</p>
+        <a class="go" target="_blank" rel="noopener" href="https://lmarenkov99.github.io/hyperX/">Open a working copy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+    <article class="card open wide">
+      <div class="pic"><img src="img/wellmedia-1600.webp" srcset="img/wellmedia-480.webp 480w, img/wellmedia-900.webp 900w, img/wellmedia-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 720px" width="1600" height="1000" alt="Wellmedia calculator with chosen services and the total price" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAoABABoJYwAAujdJXqf9AAA/vUUUeabiuoVqkYa/d1WbmduVXwA)"></div>
+      <div class="info">
+        <h3><a href="#wellmedia" data-case="wellmedia" aria-haspopup="dialog">Wellmedia calculator</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Works out the price and timeline of a website while the client chooses services.</p>
+        <ul><li>More than 70 services in 10 groups</li><li>Price and number of days update with every choice</li><li>Quantities for pages, products and texts</li></ul>
+        <p class="stack">HTML, SCSS, JavaScript, jQuery</p>
+        <a class="go" target="_blank" rel="noopener" href="https://lmarenkov99.github.io/wellMedia-calc/">Open a working copy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+    <article class="card open half">
+      <div class="pic"><img src="img/shrimp-1500.webp" srcset="img/shrimp-480.webp 480w, img/shrimp-900.webp 900w, img/shrimp-1500.webp 1500w" sizes="(max-width: 860px) 92vw, 720px" width="1500" height="937" alt="Gaming page of the Shrimp.gg agency website" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAoABABoJbAAApD1x8+wAP0YtjsgwbUqsuIzKRlBnW642s838T03/7k0cA9HgMXALIAA)"></div>
+      <div class="info">
+        <h3><a href="#shrimp" data-case="shrimp" aria-haspopup="dialog">Shrimp.gg</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Marketing agency website with case studies and a three-step brief.</p>
+        
+        <p class="stack">HTML, SCSS, JavaScript, jQuery, PHP, PHPMailer</p>
+        <a class="go" target="_blank" rel="noopener" href="https://www.shrimp.gg">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+    <article class="card open half">
+      <div class="pic"><img src="img/grande-1440.webp" srcset="img/grande-480.webp 480w, img/grande-900.webp 900w, img/grande-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 720px" width="1440" height="900" alt="First screen of the Grande Rosso website with the drawn building" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAoABABoJZwC7ADdqogjkgAA/uW5LbiSprdA8dN8mwg65UlgQEKd3KvKL4CKfMWF7QAA)"></div>
+      <div class="info">
+        <h3><a href="#grande-rosso" data-case="grande-rosso" aria-haspopup="dialog">Grande Rosso</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Apartment complex landing page that sends enquiries to a CRM.</p>
+        
+        <p class="stack">HTML, CSS, JavaScript, jQuery, PHP, Bitrix24 REST API</p>
+        <a class="go" target="_blank" rel="noopener" href="https://lmarenkov99.github.io/Grande-Rosso/">Open a working copy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+    <article class="card open third">
+      <div class="pic"><img src="img/radost-1440.webp" srcset="img/radost-480.webp 480w, img/radost-900.webp 900w, img/radost-1440.webp 1440w" sizes="(max-width: 600px) 92vw, 400px" width="1440" height="900" alt="First screen of the Radost Detstva charity page" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAoABABoJbACdADz6wL1gZAA/ursf7JVAxpwkg/de41ZkSRzIjXY7Vrf9+e4ZaF/g+bSibX0vCzmBwDF0T6r5GmMoKyNfgOD3shwAAA=)"></div>
+      <div class="info">
+        <h3><a href="#radost" data-case="radost" aria-haspopup="dialog">Radost Detstva</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Fundraising page for a children’s charity.</p>
+        
+        <p class="stack">HTML, CSS, JavaScript, jQuery, Slick</p>
+        <a class="go" target="_blank" rel="noopener" href="https://help.fond-rd.ru">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+    <article class="card open third">
+      <div class="pic"><img src="img/skolam-1440.webp" srcset="img/skolam-480.webp 480w, img/skolam-900.webp 900w, img/skolam-1440.webp 1440w" sizes="(max-width: 600px) 92vw, 400px" width="1440" height="900" alt="First screen of the Skolam-NET workshop website" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAoABABoJYgCdAEOy+vPMMAA/s4GG5F27MpJG1rluuUACz5RgV5+jWmYzLj/aYceN81r4AVdshKNunUIBtrEYU8g8MovXWzQtLVq3a4CZiYFlawAAA==)"></div>
+      <div class="info">
+        <h3><a href="#skolam" data-case="skolam" aria-haspopup="dialog">Skolam-NET</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Website of a windscreen repair workshop.</p>
+        
+        <p class="stack">HTML, SCSS, JavaScript, jQuery, Slick</p>
+        <a class="go" target="_blank" rel="noopener" href="https://www.khimki-avto.ru">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+      </div>
+    </article>
+    <article class="card open third">
+      <div class="pic"><img src="img/mooverbox-1440.webp" srcset="img/mooverbox-480.webp 480w, img/mooverbox-900.webp 900w, img/mooverbox-1440.webp 1440w" sizes="(max-width: 600px) 92vw, 400px" width="1440" height="900" alt="Mooverbox home page with film search" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAoABABoJYwAAuatdmZigAD+thF0IjIMqy1sflNGH6BpauDT2MmwbEKQo57gBbPpZtlZQ6qr6kug7dQE3BHbwwd/3RZ4RAlKNiOQAAA=)"></div>
+      <div class="info">
+        <h3><a href="#mooverbox" data-case="mooverbox" aria-haspopup="dialog">Mooverbox</a><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></h3>
+        <p>Film catalogue with user accounts and an admin panel. In progress.</p>
+        
+        <p class="stack">PHP, MySQL, JavaScript, jQuery, SCSS, TMDB API</p>
+        
+      </div>
+    </article>
+  </div>
+</section>
 
+<section class="server" aria-labelledby="server-title">
+  <div class="heading"><h2 id="server-title">Backend and APIs</h2><p class="lead">Server work from my projects: databases, accounts, bank data and connections to other services.</p></div>
+  <div class="rows">
+    <article><h3>Bank accounts in one app</h3><div><p>The server connects to banks through the Enable Banking API, loads balances and transactions and removes duplicates. Tested with real Swedbank and LHV accounts.</p></div><p class="stack">Zenvio<br><span>Node.js, Cloudflare Workers, Firebase</span></p></article>
+    <article><h3>Website enquiries straight into a CRM</h3><div><p>An enquiry is emailed and becomes a lead in Bitrix24, with the advertising channel already filled in.</p></div><p class="stack">Grande Rosso<br><span>PHP, Bitrix24 REST API</span></p></article>
+    <article><h3>User accounts and an admin panel</h3><div><p>Registration, profiles, ratings and a film database. Film details load from an outside service.</p></div><p class="stack">Mooverbox<br><span>PHP, MySQL, TMDB API</span></p></article>
+    <article><h3>Car lookup by VIN or number plate</h3><div><p>A small server queries vehicle databases and returns the make, model and engine to the app. The access keys stay on the server.</p></div><p class="stack">CarLog<br><span>Node.js, Cloudflare Workers</span></p></article>
+  </div>
+  <div class="invite"><p>Need something similar?</p><a class="btn" href="#contact">Discuss a project</a></div>
+</section>
+
+<section id="apps" class="zenvio case">
+  <div class="text">
+    <img class="icon" src="img/zenvio-icon-192.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+    <h2>Zenvio</h2>
+    <p class="lead">A personal finance app for iPhone.</p>
+    <p class="status">In development, not released yet</p>
+    <ul><li>Connects bank accounts and loads balances and transactions</li><li>Imports PDF and CSV bank statements</li><li>Shows how much is free to spend until payday</li><li>Keeps track of loans, debts, savings and budgets</li></ul>
+    <a class="btn quiet" href="#zenvio" data-case="zenvio" aria-haspopup="dialog">Technical details<span class="hidden">: Zenvio</span></a>
+  </div>
+  <div class="pair">
+    <div class="phone"><img src="img/zenvio-dark-720.webp" srcset="img/zenvio-dark-360.webp 360w, img/zenvio-dark-720.webp 720w" sizes="(max-width: 860px) 44vw, 270px" width="720" height="1565" alt="Zenvio home screen with the balance, income and expenses for the month" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoQACMAPwlyrVArpyQitVgIAXAhCWcAAD21y8+Xvw1ahNB36xVQAP7sTTIyWy9gMj+4iNh5Hu43Qowd9uwCfVfSeoB8MFUtwdtyhu/PmV2+2IRfdmwF9TyyPwfC6krBOcDHgI1+iKHvRjgIuV4cylEk6M+/aSkjepuAOwzWg4AAAA==)"></div>
+    <div class="phone"><img src="img/zenvio-payday-720.webp" srcset="img/zenvio-payday-360.webp 360w, img/zenvio-payday-720.webp 720w" sizes="(max-width: 860px) 44vw, 270px" width="720" height="1558" alt="Zenvio screen with the money left until payday" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoQACMAPxFys1CsJqSiqqwBgCIJaQAAPU3+KdEv9s6DrYAA/uvk5aP4OjTfHb4EEG1XWGAPHsapg5rUZfUKEjEAs7Oc6KRQAAA=)"></div>
+  </div>
+  <p class="figure"><b id="count">689</b> <span>automated tests in Zenvio check calculations, statement import and bank sync</span></p>
+</section>
+
+<section class="carlog">
+  <div class="text">
+    <img class="icon" src="img/carlog-icon-192.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+    <h2>CarLog</h2>
+    <p class="lead">A car log that reads live engine data over Bluetooth.</p>
+    <p class="status">In development, tested on a real car</p>
+    <a class="btn quiet" href="#carlog" data-case="carlog" aria-haspopup="dialog">Technical details<span class="hidden">: CarLog</span></a>
+  </div>
+  <div class="strip" tabindex="0" role="region" aria-label="CarLog screens">
+    <figure><div class="phone"><img src="img/carlog-home-en-720.webp" srcset="img/carlog-home-en-360.webp 360w, img/carlog-home-en-720.webp 720w" sizes="(max-width: 860px) 270px, 290px" width="720" height="1565" alt="CarLog overview of a Nissan Qashqai" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASoQACMAPwlyrVArpyQitVgIAXAhCWMAAD6J9NOowQRt1lcNZfpy1qo80AD+2PLj2Pgr7gP4qgH5mW9cdgzgE+lZXAURAwP9B4UPRvIn4KQhf07yxZsi4ay8LxfQ5N9geZvBwEHkt40mJFu8/RGHHtZYdUdNZhLwAAA=)"></div><figcaption>Mileage, condition and next service</figcaption></figure>
+    <figure><div class="phone"><img src="img/carlog-panel-720.webp" srcset="img/carlog-panel-360.webp 360w, img/carlog-panel-720.webp 720w" sizes="(max-width: 860px) 270px, 290px" width="720" height="1558" alt="CarLog panel with six engine sensors" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAwCdASoQACMAPxFqr1AsJaQitVgIAYAiCWUAyrQcus5XIJIAAP7uTDxR3MIjjSrL+Gy2jp+sNbsRcqznxgdsy2OUCFSbyCpaG7RUlkAYAA==)"></div><figcaption>Live engine sensors</figcaption></figure>
+    <figure><div class="phone"><img src="img/carlog-graph-720.webp" srcset="img/carlog-graph-360.webp 360w, img/carlog-graph-720.webp 720w" sizes="(max-width: 860px) 270px, 290px" width="720" height="1558" alt="Engine speed graph in CarLog" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoQACMAPxF0sVEsJqSiqqwBgCIJZQDNwBZy+zhJtmsQAAD+6NHg8YdWBmYd6WYGbTwUTITduhoPCNLfnr7pC+l4BwQRp/I/PXo7NgAA)"></div><figcaption>Sensor graphs for a recorded trip</figcaption></figure>
+    <figure><div class="phone"><img src="img/carlog-history-720.webp" srcset="img/carlog-history-360.webp 360w, img/carlog-history-720.webp 720w" sizes="(max-width: 860px) 270px, 290px" width="720" height="1565" alt="Car history in CarLog" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoQACMAPxF2sFGsJySiqqwBgCIJZQAFEAHm6QHwHN9ZoZj/fjgIiAAA/tjECP7qsguEOWEHw3s17U6PPetj+UTGtR30HlgBR1Nr0Ef6zgNaTiuwDp5C5O/1h1w1EWfXfP3A17Fzi8n5dQAjf6OKgQYdDJQK4mveDGHAAA==)"></div><figcaption>Refuelling, repairs and diagnostics</figcaption></figure>
+  </div>
+</section>
+
+<section class="watch case">
+  <div class="dial" aria-hidden="true"><div><img src="img/ytwatch-icon-512.webp" width="512" height="512" alt="" loading="lazy" decoding="async"></div></div>
+  <div class="text">
+    <h2>YTWatch</h2>
+    <p class="lead">An app for watching YouTube on Apple Watch.</p>
+    <p class="status">In development</p>
+    <p>Search, subscriptions, playlists and video on the wrist. I made it with ChatGPT as a coding assistant.</p>
+    <a class="btn quiet" href="#ytwatch" data-case="ytwatch" aria-haspopup="dialog">Technical details<span class="hidden">: YTWatch</span></a>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="heading"><h2>Services</h2><p class="lead">Not sure which one you need? Describe the problem in your own words and I will suggest how to solve it.</p></div>
+  <div class="offers">
+    <article><h3>Frontend development</h3><p>The part people see: pages, forms and animation that work on phones and computers.</p></article>
+    <article><h3>Backend development</h3><p>The part behind the page: databases, user accounts, admin panels and form processing.</p></article>
+    <article><h3>Full stack development</h3><p>The whole project from one developer, so you don’t have to coordinate several people.</p></article>
+    <article><h3>Landing pages and company websites</h3><p>One page for a product or campaign, or a multi-page site about your company. WordPress is possible too.</p></article>
+    <article><h3>Web apps</h3><p>Calculators, catalogues, customer accounts and other tools that run in the browser.</p></article>
+    <article><h3>API integrations</h3><p>I connect your site to a CRM, bank, email or another service so they exchange data on their own.</p></article>
+    <article><h3>Fixes and improvements</h3><p>I find what is broken on your current site, repair it and add what is missing.</p></article>
+    <article><h3>iOS and watchOS apps</h3><p>Native apps for iPhone and Apple Watch, with a server if the app needs one.</p></article>
+    <article><h3>Business process automation</h3><p>Work your team does by hand can run by itself: enquiries go to the CRM, data loads from files.</p></article>
+  </div>
+  <a class="btn" href="#contact">Discuss a project</a>
+</section>
+
+<section id="about" class="about">
+  <h2>About me</h2>
+  <div class="cols">
+    <div class="story"><p>I’m Leonid, a web and iOS developer living in Tallinn, Estonia. I have been building websites for clients since October 2019. Three of the sites on this page, Shrimp.gg, Radost Detstva and Skolam-NET, are still in use today.</p><p>I can run a project on my own, from the first conversation to launch, and you talk directly to the person who writes the code. I also work alongside other developers: on HyperX I built the frontend while another developer built the backend.</p><p>If you already have a site, I can work with its existing code instead of starting from scratch.</p><p>Zenvio and CarLog are my own products, and I plan to release both in the App Store. I decide what they should do and build them myself. I’m also open to long-term work: after launch I can keep fixing and improving your project.</p></div>
+    <dl><div><dt>Location</dt><dd>Tallinn, Estonia. I work remotely with clients in any country.</dd></div><div><dt>Languages</dt><dd>Russian is my native language. I understand spoken English and speak it at A2–B1 level, so I prefer to agree the details in writing.</dd></div><div><dt>Payment</dt><dd>To my entrepreneur account in an Estonian bank.</dd></div></dl>
+  </div>
+  <div class="tech"><h3>Technologies</h3>
+    <dl><div><dt>Frontend</dt><dd>HTML, CSS, SCSS, JavaScript, jQuery, WordPress</dd></div><div><dt>Backend</dt><dd>PHP, MySQL, Node.js, Firebase, Cloudflare Workers</dd></div><div><dt>APIs</dt><dd>REST, OAuth, Enable Banking, Bitrix24, TMDB, YouTube</dd></div><div><dt>iOS and watchOS</dt><dd>Swift, SwiftUI, SwiftData, Core Bluetooth, StoreKit, AVFoundation, Vision, WidgetKit</dd></div></dl>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <h2>Tell me about your project</h2>
+  <p class="lead">Write what you need and when. If you already have a site, add the link. You can write in English or Russian.</p>
+  <p class="label">Telegram</p>
+  <a class="main" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">@Lmarenkov99</a>
+  <dl class="ways">
+    <div><dt>Email</dt><dd><a href="mailto:lmarenkov99@gmail.com?subject=Project%20enquiry">lmarenkov99@gmail.com</a></dd></div>
+    <div><dt>GitHub</dt><dd><a target="_blank" rel="noopener" href="https://github.com/lmarenkov99">github.com/lmarenkov99</a></dd></div>
+  </dl>
+</footer>
+
+<dialog id="hyperx" class="sheet" aria-labelledby="hyperx-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="hyperx-title" tabindex="-1">HyperX: Origins vs Dart</h2>
+    <p class="lead">Interactive promo site for a contest between two gaming devices.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://lmarenkov99.github.io/hyperX/">Open a working copy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+  </div>
+  <div class="shots with-phone"><div class="pic"><img src="img/hyperx-1600.webp" srcset="img/hyperx-480.webp 480w, img/hyperx-900.webp 900w, img/hyperx-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 760px" width="1600" height="1000" alt="HyperX promo site: Alloy Origins keyboard against Pulsefire Dart mouse" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAoABABoJbACdADx8dn604AA/u+G2H1qwlW0k1R/Zz05Cn8JZQQ+yd4YqpRlpKdQjgjHmlXD5fWQJJkBecCBrSxmtu0gFkNAAA==)"></div><div class="phone"><img src="img/hyperx-phone-720.webp" srcset="img/hyperx-phone-360.webp 360w, img/hyperx-phone-720.webp 720w" sizes="200px" width="720" height="1558" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBACdASoQACMAPv1oqlArJiQitUgBYB+JbAC/Sf/gSAP60HUqSMG0UCDdbAD+d5LuCGnmeZL3zUDRsPljuMEbMrL9KED72uaxN0iI+MWA+71UIZW6y1UZ2EsbGudmqDpX/+Idhfj/Vy12X4MQQ2pmdT2H+qSKKVkexIKbrlSGH/vh24fxQHKvyUEECR0+xxB6L5SxV4lwOAAA)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>HyperX was launching a keyboard and a mouse at the same time. The site had to present both products, explain the contest and let visitors join one of two teams.</p></section>
+    <section><h3>My part</h3><p>I built the whole frontend. Another developer built the server side.</p></section>
+    <section><h3>What it does</h3><ul><li>First screen that compares two products side by side</li><li>Team selection with streamers and voting button states</li><li>Leaderboard with tabs and team progress bars</li><li>Product specifications, videos and shops by country</li></ul></section>
+    <section><h3>How it works</h3><ul><li>On a computer, the products, prizes and teams stand side by side. On tablets and phones the same blocks become swipeable sliders.</li><li>Specifications, ratings and shops switch in place, so the page does not reload.</li><li>The progress bars are drawn from two values, the points scored and the goal.</li></ul></section>
+    <section><h3>Result</h3><p>The site was launched for the contest, which is now over. The link opens a copy of the frontend.</p></section>
+    <section><h3>Built with</h3><p>HTML, SCSS, JavaScript, jQuery, Slick</p></section>
+  </div>
+  <div class="more"><div class="pic"><img src="img/hyperx-teams-1600.webp" srcset="img/hyperx-teams-480.webp 480w, img/hyperx-teams-900.webp 900w, img/hyperx-teams-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 500px" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAoABABoJZQAAujdcyx/4eAAAP712suNY6+Xunu5gnnZ636aLM/dArsl4D8cLPf+G+ZxPBhoYjktYAAAAA==)"></div><div class="pic"><img src="img/hyperx-specs-1600.webp" srcset="img/hyperx-specs-480.webp 480w, img/hyperx-specs-900.webp 900w, img/hyperx-specs-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 500px" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoQAAoABABoJZAC7AEO/MX6yAD+9qt4lj3G6c/5FymvEMEAngvxDFFAAAA=)"></div></div>
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="wellmedia" class="sheet" aria-labelledby="wellmedia-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="wellmedia-title" tabindex="-1">Wellmedia calculator</h2>
+    <p class="lead">Works out the price and timeline of a website while the client chooses services.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://lmarenkov99.github.io/wellMedia-calc/">Open a working copy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+  </div>
+  <div class="shots with-phone"><div class="pic"><img src="img/wellmedia-1600.webp" srcset="img/wellmedia-480.webp 480w, img/wellmedia-900.webp 900w, img/wellmedia-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 760px" width="1600" height="1000" alt="Wellmedia calculator with chosen services and the total price" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAQCdASoQAAoABABoJYwAAujdJXqf9AAA/vUUUeabiuoVqkYa/d1WbmduVXwA)"></div><div class="phone"><img src="img/wellmedia-phone-720.webp" srcset="img/wellmedia-phone-360.webp 360w, img/wellmedia-phone-720.webp 720w" sizes="200px" width="720" height="1558" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQBACdASoQACMAPv1oqlArJiQitUgBYB+JZwDLpCzbAnl4cSt31Yi8wAD+8clI6zb2fPiaAUMwxj0kNvkxU3CwiOEMSUtaElOdHhGlfsqAAA==)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>A web studio needed a calculator that shows a client the price and timeline of a future website, broken down by type of work.</p></section>
+    <section><h3>My part</h3><p>I built all of it: the layout, the interface behaviour and the calculation.</p></section>
+    <section><h3>What it does</h3><ul><li>More than 70 services in 10 groups, from content to support</li><li>Choice of site type and content management system</li><li>Quantities for work priced per page or per item</li><li>A summary with the cost of each group, the total and the timeline</li></ul></section>
+    <section><h3>How it works</h3><ul><li>Each service stores its own price, duration and group in the page markup. A price can be changed without touching the calculation code.</li><li>Every change recalculates ten subtotals, the total and the number of days, including quantities.</li><li>On a computer the summary stays in view while the client scrolls the list.</li></ul></section>
+    <section><h3>Result</h3><p>The calculator was launched for the client. The link opens a working copy, where the order button does not send anything.</p></section>
+    <section><h3>Built with</h3><p>HTML, SCSS, JavaScript, jQuery</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="shrimp" class="sheet" aria-labelledby="shrimp-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="shrimp-title" tabindex="-1">Shrimp.gg</h2>
+    <p class="lead">Marketing agency website with case studies and a three-step brief.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.shrimp.gg">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+  </div>
+  <div class="shots with-phone"><div class="pic"><img src="img/shrimp-1500.webp" srcset="img/shrimp-480.webp 480w, img/shrimp-900.webp 900w, img/shrimp-1500.webp 1500w" sizes="(max-width: 860px) 92vw, 760px" width="1500" height="937" alt="Gaming page of the Shrimp.gg agency website" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAoABABoJbAAApD1x8+wAP0YtjsgwbUqsuIzKRlBnW642s838T03/7k0cA9HgMXALIAA)"></div><div class="phone"><img src="img/shrimp-phone-720.webp" srcset="img/shrimp-phone-360.webp 360w, img/shrimp-phone-720.webp 720w" sizes="200px" width="720" height="1558" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoQACMAPw1ur1AsJiQitVgIAYAhiUAZxwLNDqX2RRn0UgYFtiAgAP6p7VDzgNNnhSFpRG16ZTHuuFNdfo1z6EMx7+MfDIoDIBSCKtxCCEt4alYN4gnI2nQ0Zy0udpxjx+HB2AAA)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>The agency needed a website that shows its services and past campaigns and collects project requests.</p></section>
+    <section><h3>My part</h3><p>I built the pages, the interactive parts and the form processing on the server.</p></section>
+    <section><h3>What it does</h3><ul><li>Main, gaming and production pages plus a separate brief</li><li>Multi-level service menu and case studies by category</li><li>Video on the page</li><li>Three-step brief: contacts, services, budget</li></ul></section>
+    <section><h3>How it works</h3><ul><li>The next step of the brief opens only when the required fields are filled in.</li><li>Requests are sent by email from a PHP script through SMTP. The visitor stays on the page.</li><li>The map loads only when the visitor gets close to it, so it does not slow down the first screen.</li></ul></section>
+    <section><h3>Result</h3><p>The site was launched and is still online.</p></section>
+    <section><h3>Built with</h3><p>HTML, SCSS, JavaScript, jQuery, PHP, PHPMailer</p></section>
+  </div>
+  <div class="more"><div class="pic"><img src="img/shrimp-form-1600.webp" srcset="img/shrimp-form-480.webp 480w, img/shrimp-form-900.webp 900w, img/shrimp-form-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 500px" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAoABABoJQAAXVtIW2GsAAD+864lWj1hKBf416XTHzq9G9Q5MY0sbqxfD3gYG3kSVLSJhLGPhREXQCAAAA==)"></div></div>
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="grande-rosso" class="sheet" aria-labelledby="grande-rosso-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="grande-rosso-title" tabindex="-1">Grande Rosso</h2>
+    <p class="lead">Apartment complex landing page that sends enquiries to a CRM.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://lmarenkov99.github.io/Grande-Rosso/">Open a working copy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+  </div>
+  <div class="shots with-phone"><div class="pic"><img src="img/grande-1440.webp" srcset="img/grande-480.webp 480w, img/grande-900.webp 900w, img/grande-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 760px" width="1440" height="900" alt="First screen of the Grande Rosso website with the drawn building" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAoABABoJZwC7ADdqogjkgAA/uW5LbiSprdA8dN8mwg65UlgQEKd3KvKL4CKfMWF7QAA)"></div><div class="phone"><img src="img/grande-phone-720.webp" srcset="img/grande-phone-360.webp 360w, img/grande-phone-720.webp 720w" sizes="200px" width="720" height="1558" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBACdASoQACMAPxF8tVOsJ6UiqqgBgCIJSYAKaO//AcxZDU1Av2t/nAAA/ufD9+XXxbz+++bBb0py2zoJlakgDJCf5lBPES07ZMHM50uzn+3WcUN7MTIeit1mwTD5oaby6Gv1C0rFo3QJt6L5TffUbj+wgaEQnrm5RyGO2DcKBbLzSNRfB29d3262rhpw7H2nKMr4j5MAAA==)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>The property developer behind a 26-apartment complex in Kazan needed a page that presents the property and collects enquiries for the sales team.</p></section>
+    <section><h3>My part</h3><p>I built the page, the animation and the server scripts that process enquiries.</p></section>
+    <section><h3>What it does</h3><ul><li>Opening animation in which the buildings are drawn on screen</li><li>Offer request and callback forms</li><li>Phone number mask and a confirmation after sending</li></ul></section>
+    <section><h3>How it works</h3><ul><li>Each enquiry goes to email and at the same time becomes a lead in Bitrix24 through its REST API.</li><li>The script works out which advertising channel the visitor came from and adds it to the lead. The sales team sees the source without typing it in.</li></ul></section>
+    <section><h3>Result</h3><p>The site was launched for the client. The link opens a copy, where the forms do not send enquiries.</p></section>
+    <section><h3>Built with</h3><p>HTML, CSS, JavaScript, jQuery, PHP, Bitrix24 REST API</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="radost" class="sheet" aria-labelledby="radost-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="radost-title" tabindex="-1">Radost Detstva</h2>
+    <p class="lead">Fundraising page for a children’s charity.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://help.fond-rd.ru">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+  </div>
+  <div class="shots with-phone"><div class="pic"><img src="img/radost-1440.webp" srcset="img/radost-480.webp 480w, img/radost-900.webp 900w, img/radost-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 760px" width="1440" height="900" alt="First screen of the Radost Detstva charity page" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAoABABoJbACdADz6wL1gZAA/ursf7JVAxpwkg/de41ZkSRzIjXY7Vrf9+e4ZaF/g+bSibX0vCzmBwDF0T6r5GmMoKyNfgOD3shwAAA=)"></div><div class="phone"><img src="img/radost-phone-720.webp" srcset="img/radost-phone-360.webp 360w, img/radost-phone-720.webp 720w" sizes="200px" width="720" height="1558" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoQACMAPxF8tlOsJ6UiqqgBgCIJbAC98ExA5TEmfXPHqW37sSVFAAD+1r2uPolhKXqdccqW8hGDr1/WQjBGCmjUTRyMlvjp9bYVsND828h2pUr2VIZbdU9jsLRlnFomgQuDbGTMaoJIyJaeYpMxuUNAAAA=)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>A charity that helps disabled children needed a page to raise money for wheelchairs.</p></section>
+    <section><h3>My part</h3><p>I built the page: the markup, the responsive layout and the scripts.</p></section>
+    <section><h3>What it does</h3><ul><li>Fundraising goal with a progress bar</li><li>Stories of children who need help</li><li>Slider with families the charity has already helped</li></ul></section>
+    <section><h3>How it works</h3><ul><li>In my version, the charity’s own donation form is built into the page, so payment details never pass through this site.</li><li>The slider shows three, two or one card depending on the screen width.</li></ul></section>
+    <section><h3>Result</h3><p>The page was launched and is still online.</p></section>
+    <section><h3>Built with</h3><p>HTML, CSS, JavaScript, jQuery, Slick</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="skolam" class="sheet" aria-labelledby="skolam-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="skolam-title" tabindex="-1">Skolam-NET</h2>
+    <p class="lead">Website of a windscreen repair workshop.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.khimki-avto.ru">Open the live site<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="hidden"> (opens in a new tab)</span></a>
+  </div>
+  <div class="shots with-phone"><div class="pic"><img src="img/skolam-1440.webp" srcset="img/skolam-480.webp 480w, img/skolam-900.webp 900w, img/skolam-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 760px" width="1440" height="900" alt="First screen of the Skolam-NET workshop website" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAoABABoJYgCdAEOy+vPMMAA/s4GG5F27MpJG1rluuUACz5RgV5+jWmYzLj/aYceN81r4AVdshKNunUIBtrEYU8g8MovXWzQtLVq3a4CZiYFlawAAA==)"></div><div class="phone"><img src="img/skolam-phone-720.webp" srcset="img/skolam-phone-360.webp 360w, img/skolam-phone-720.webp 720w" sizes="200px" width="720" height="1558" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAAAQBgCdASoQACMAPwlyrVArpyQitVgIAXAhCWIAnTKCjmW3+pQVQAzyk3TcXU/0Pdgb3ILgcu8+MwAA/fBmTUOqcvrDVA1CCdg5JrDwqFFLaW10M3npn8aTcOeeipmcmW9lVc/RqSlnWpZmSbLMDcPcYWe+VXlHYRy3uZ8zIFVSyA6hTGJ8N6xlTnEz2xF8Mk2KAOjyoO2a4jRu7swPudGT0kod0Cqe17eN6aNWt4OlwRM0nEL4oa1Bxm+Evsy4+aMFWfXaYAIwOM3n5wgo8AAA)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>A workshop needed a site that answers a driver’s usual questions: what can be repaired, how much it costs, and when and where to come.</p></section>
+    <section><h3>My part</h3><p>I built the whole site.</p></section>
+    <section><h3>What it does</h3><ul><li>12 pages: services, prices, guarantee, opening hours, contacts and others</li><li>Photo slider and a menu for phones</li><li>Map with directions</li></ul></section>
+    <section><h3>How it works</h3><ul><li>The pages are plain HTML with no database, so the site needs almost no maintenance.</li><li>The map loads only when the visitor scrolls close to it.</li></ul></section>
+    <section><h3>Result</h3><p>The site was launched and is still online.</p></section>
+    <section><h3>Built with</h3><p>HTML, SCSS, JavaScript, jQuery, Slick</p></section>
+  </div>
+  <div class="more"><div class="pic"><img src="img/skolam-price-1600.webp" srcset="img/skolam-price-480.webp 480w, img/skolam-price-900.webp 900w, img/skolam-price-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 500px" width="1600" height="1000" alt="" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoQAAoABABoJZACdAEUpNevAAAA/uDZIRuELlyj2sOclLcYsN1nWTvEAAA=)"></div></div>
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="mooverbox" class="sheet" aria-labelledby="mooverbox-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="mooverbox-title" tabindex="-1">Mooverbox</h2>
+    <p class="lead">Film catalogue with user accounts and an admin panel. In progress.</p>
+    
+  </div>
+  <div class="shots"><div class="pic"><img src="img/mooverbox-1440.webp" srcset="img/mooverbox-480.webp 480w, img/mooverbox-900.webp 900w, img/mooverbox-1440.webp 1440w" sizes="(max-width: 860px) 92vw, 760px" width="1440" height="900" alt="Mooverbox home page with film search" loading="lazy" decoding="async" style="background-image:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAoABABoJYwAAuatdmZigAD+thF0IjIMqy1sflNGH6BpauDT2MmwbEKQo57gBbPpZtlZQ6qr6kug7dQE3BHbwwd/3RZ4RAlKNiOQAAA=)"></div></div>
+  <div class="facts">
+    <section><h3>The task</h3><p>My own project: a catalogue where people find films, rate them and put together collections.</p></section>
+    <section><h3>My part</h3><p>I wrote both the frontend and the backend.</p></section>
+    <section><h3>What it does</h3><ul><li>Films, series, cartoons and actors with their own pages</li><li>Registration, profile, password recovery by email</li><li>Ratings, favourites and a random film picker</li><li>Admin panel for adding films</li></ul></section>
+    <section><h3>How it works</h3><ul><li>In the admin panel you enter a film ID, and the title, description, trailer and other details load from the TMDB API.</li><li>Users, films and favourites are stored in MySQL. Passwords are stored only as hashes.</li></ul></section>
+    <section><h3>Status</h3><p>Not finished and not public yet, so there is no link.</p></section>
+    <section><h3>Built with</h3><p>PHP, MySQL, JavaScript, jQuery, SCSS, TMDB API</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="zenvio" class="sheet" aria-labelledby="zenvio-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="zenvio-title" tabindex="-1">Zenvio</h2>
+    <p class="lead">A personal finance app for iPhone.</p>
+    
+  </div>
+  
+  <div class="facts">
+    
+    <section><h3>My part</h3><p>I build it on my own: the app, the server and the tests.</p></section>
+    
+    <section class="full"><h3>How it works</h3><ul><li>Bank connection works through the Enable Banking API and has been tested with real Swedbank and LHV accounts.</li><li>The private key for bank access stays on the server and never reaches the phone.</li><li>New transactions are compared with the ones already loaded, so nothing is counted twice.</li><li>Data is stored on the phone and synced through Firebase. The account and all its data can be deleted from the app.</li><li>There are 606 automated tests for the app and 83 for the server.</li><li>The interface is in English, Russian and Estonian.</li></ul></section>
+    <section><h3>Status</h3><p>In development. I plan to release it in the App Store. For now it runs on my own iPhone.</p></section>
+    <section><h3>Built with</h3><p>Swift, SwiftUI, SwiftData, StoreKit, Firebase, Cloudflare Workers, Node.js, Enable Banking API</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="carlog" class="sheet" aria-labelledby="carlog-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="carlog-title" tabindex="-1">CarLog</h2>
+    <p class="lead">A car log that reads live engine data over Bluetooth.</p>
+    
+  </div>
+  
+  <div class="facts">
+    
+    <section><h3>My part</h3><p>I build it on my own and test it on a real car.</p></section>
+    
+    <section class="full"><h3>How it works</h3><ul><li>The iPhone connects over Bluetooth or Wi-Fi to an adapter plugged into the car’s OBD diagnostic port.</li><li>The app sends commands to the adapter, decodes the replies and shows engine speed, temperature and other readings.</li><li>It supports both CAN and the older K-line, which responds more slowly. The app tunes its requests to the speed of the connection.</li><li>Trips can be recorded, viewed as graphs and compared. Fault codes are saved in the car’s history.</li><li>Price and litres are recognised from a photo of the fuel pump.</li><li>More than 140 automated tests cover the calculations, the data and the adapter connection.</li></ul></section>
+    <section><h3>Status</h3><p>In development. I plan to release it in the App Store. For now it runs on my own iPhone.</p></section>
+    <section><h3>Built with</h3><p>Swift, SwiftUI, SwiftData, Core Bluetooth, Swift Charts, Vision, Node.js</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<dialog id="ytwatch" class="sheet" aria-labelledby="ytwatch-title">
+  <div class="bar"><button class="x" type="button" data-close>Close<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="top">
+    <h2 id="ytwatch-title" tabindex="-1">YTWatch</h2>
+    <p class="lead">An app for watching YouTube on Apple Watch.</p>
+    
+  </div>
+  
+  <div class="facts">
+    
+    <section><h3>My part</h3><p>There were no other people on the project. ChatGPT helped me write the code. I set the tasks, put the app together and checked the result.</p></section>
+    
+    <section class="full"><h3>How it works</h3><ul><li>The interface is made for a small screen: search, subscriptions, playlists and viewing history.</li><li>You sign in with a Google account, and the app remembers you.</li><li>Video plays through the watch’s own speaker, without headphones.</li><li>A watch face widget opens the app.</li></ul></section>
+    <section><h3>Status</h3><p>In development. An independent app, not affiliated with Google, YouTube or Apple.</p></section>
+    <section><h3>Built with</h3><p>Swift, SwiftUI, watchOS, AVFoundation, WidgetKit, Google OAuth, YouTube API</p></section>
+  </div>
+  
+  <div class="invite"><p>Need something similar?</p><a class="btn" target="_blank" rel="noopener" href="https://t.me/Lmarenkov99">Discuss a project<span class="hidden"> (Telegram, opens in a new tab)</span></a></div>
+</dialog>
+<div class="cursor" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
+<script src="main.js"></script>
+<script src="motion.js"></script>
 </body>
-
 </html>
