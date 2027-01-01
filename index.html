@@ -38,7 +38,11 @@ document.documentElement.classList.add('js');
   if (!lang) lang = /^ru\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || '') ? 'ru' : 'en';
   if (lang === 'ru') {
     document.documentElement.classList.add('wait');
-    if (self === top) location.replace((location.protocol === 'file:' ? 'ru/index.html' : 'ru/') + location.hash);
+    if (self === top) {
+      // Откуда пришёл посетитель: после перехода на русскую версию браузер это забывает.
+      try { if (document.referrer) sessionStorage.setItem('from', document.referrer); } catch {}
+      location.replace((location.protocol === 'file:' ? 'ru/index.html' : 'ru/') + location.search + location.hash);
+    }
   }
 }
 </script>
@@ -439,5 +443,6 @@ document.documentElement.classList.add('js');
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
 <script src="main.js"></script>
 <script src="motion.js"></script>
+<script src="analytics.js" data-src="https://cloud.umami.is/script.js" data-id="00681c8a-2374-47ff-9387-8d186f4f85bb" data-host="lmarenkov99.github.io" data-names="{&quot;hyperx&quot;:&quot;HyperX: Origins vs Dart&quot;,&quot;wellmedia&quot;:&quot;Калькулятор Wellmedia&quot;,&quot;shrimp&quot;:&quot;Shrimp.gg&quot;,&quot;grande-rosso&quot;:&quot;Grande Rosso&quot;,&quot;radost&quot;:&quot;Радость детства&quot;,&quot;skolam&quot;:&quot;Сколам-НЕТ&quot;,&quot;mooverbox&quot;:&quot;Mooverbox&quot;,&quot;zenvio&quot;:&quot;Zenvio&quot;,&quot;carlog&quot;:&quot;CarLog&quot;,&quot;ytwatch&quot;:&quot;YTWatch&quot;}"></script>
 </body>
 </html>
